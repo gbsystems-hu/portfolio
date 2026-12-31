@@ -25,4 +25,4 @@ A példák szemléltető adatokat használnak. A portfólió kizárólag bemutat
 
 ---
 
-[GB Systems](https://gbsystems.hu/) · [Gábris Balázs a LinkedInen](https://www.linkedin.com/in/balazs-gabris/) · [hello@gbsystems.hu](mailto:hello@gbsystems.hu)
+[GB Systems](https://gbsystems.hu/) · [GB Systems a LinkedInen](https://www.linkedin.com/company/gbsystems-hu/) · [Gábris Balázs a LinkedInen](https://www.linkedin.com/in/balazs-gabris/) · [hello@gbsystems.hu](mailto:hello@gbsystems.hu)
